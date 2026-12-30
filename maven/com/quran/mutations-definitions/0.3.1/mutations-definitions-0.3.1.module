@@ -1,0 +1,276 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.quran",
+    "module": "mutations-definitions",
+    "version": "0.3.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "metadataApiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mutations-definitions-metadata-0.3.1.jar",
+          "url": "mutations-definitions-0.3.1.jar",
+          "size": 4031,
+          "sha512": "ca5e95a00496ecfd2b7661f7f1f353ec8b7cf3bf9d9dff152b468fdb4fdb247c9efbdf7189cae2cf1adacd3607e59e5f547f765f0effc64f314dc5ffa4f8d503",
+          "sha256": "ab9c60d7f1f97dc0feda94761655af3cc8c2cc6ad467dc3b758f41db8e00f8ed",
+          "sha1": "81fa6fe261f0b0dd08c47f663ece02a8a60207eb",
+          "md5": "1a7da2753dcaf8356896d9f137767bec"
+        }
+      ]
+    },
+    {
+      "name": "metadataSourcesElements",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.platform.type": "common"
+      },
+      "files": [
+        {
+          "name": "mutations-definitions-kotlin-0.3.1-sources.jar",
+          "url": "mutations-definitions-0.3.1-sources.jar",
+          "size": 3642,
+          "sha512": "1123d41436ae1726a3d1550d134058de78e62c8a836f7bd6e0f245a0e5399f4f11c548efbdfa92963fe9b27a0a73db0ada20fbdbe0451ff4a115aa5f9e0e68a7",
+          "sha256": "fbc7b2cb7d7a3dc1814d5fa0138f70e4d52fa93ccdd173a8e5f4026b8cff5a30",
+          "sha1": "5fa4a034b070fa576732e7afbde31759ea37f397",
+          "md5": "63400e370f9b37fc7e60fee832159983"
+        }
+      ]
+    },
+    {
+      "name": "iosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mutations-definitions-iosarm64/0.3.1/mutations-definitions-iosarm64-0.3.1.module",
+        "group": "com.quran",
+        "module": "mutations-definitions-iosarm64",
+        "version": "0.3.1"
+      }
+    },
+    {
+      "name": "iosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mutations-definitions-iosarm64/0.3.1/mutations-definitions-iosarm64-0.3.1.module",
+        "group": "com.quran",
+        "module": "mutations-definitions-iosarm64",
+        "version": "0.3.1"
+      }
+    },
+    {
+      "name": "iosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mutations-definitions-iosarm64/0.3.1/mutations-definitions-iosarm64-0.3.1.module",
+        "group": "com.quran",
+        "module": "mutations-definitions-iosarm64",
+        "version": "0.3.1"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mutations-definitions-iossimulatorarm64/0.3.1/mutations-definitions-iossimulatorarm64-0.3.1.module",
+        "group": "com.quran",
+        "module": "mutations-definitions-iossimulatorarm64",
+        "version": "0.3.1"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mutations-definitions-iossimulatorarm64/0.3.1/mutations-definitions-iossimulatorarm64-0.3.1.module",
+        "group": "com.quran",
+        "module": "mutations-definitions-iossimulatorarm64",
+        "version": "0.3.1"
+      }
+    },
+    {
+      "name": "iosSimulatorArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "ios_simulator_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mutations-definitions-iossimulatorarm64/0.3.1/mutations-definitions-iossimulatorarm64-0.3.1.module",
+        "group": "com.quran",
+        "module": "mutations-definitions-iossimulatorarm64",
+        "version": "0.3.1"
+      }
+    },
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../mutations-definitions-jvm/0.3.1/mutations-definitions-jvm-0.3.1.module",
+        "group": "com.quran",
+        "module": "mutations-definitions-jvm",
+        "version": "0.3.1"
+      }
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../mutations-definitions-jvm/0.3.1/mutations-definitions-jvm-0.3.1.module",
+        "group": "com.quran",
+        "module": "mutations-definitions-jvm",
+        "version": "0.3.1"
+      }
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "available-at": {
+        "url": "../../mutations-definitions-jvm/0.3.1/mutations-definitions-jvm-0.3.1.module",
+        "group": "com.quran",
+        "module": "mutations-definitions-jvm",
+        "version": "0.3.1"
+      }
+    },
+    {
+      "name": "macosArm64ApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-api",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mutations-definitions-macosarm64/0.3.1/mutations-definitions-macosarm64-0.3.1.module",
+        "group": "com.quran",
+        "module": "mutations-definitions-macosarm64",
+        "version": "0.3.1"
+      }
+    },
+    {
+      "name": "macosArm64SourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-runtime",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mutations-definitions-macosarm64/0.3.1/mutations-definitions-macosarm64-0.3.1.module",
+        "group": "com.quran",
+        "module": "mutations-definitions-macosarm64",
+        "version": "0.3.1"
+      }
+    },
+    {
+      "name": "macosArm64MetadataElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "non-jvm",
+        "org.gradle.usage": "kotlin-metadata",
+        "org.jetbrains.kotlin.native.target": "macos_arm64",
+        "org.jetbrains.kotlin.platform.type": "native"
+      },
+      "available-at": {
+        "url": "../../mutations-definitions-macosarm64/0.3.1/mutations-definitions-macosarm64-0.3.1.module",
+        "group": "com.quran",
+        "module": "mutations-definitions-macosarm64",
+        "version": "0.3.1"
+      }
+    }
+  ]
+}

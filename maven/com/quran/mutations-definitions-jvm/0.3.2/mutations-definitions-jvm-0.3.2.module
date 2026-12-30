@@ -1,0 +1,109 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../mutations-definitions/0.3.2/mutations-definitions-0.3.2.module",
+    "group": "com.quran",
+    "module": "mutations-definitions",
+    "version": "0.3.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mutations-definitions-jvm-0.3.2.jar",
+          "url": "mutations-definitions-jvm-0.3.2.jar",
+          "size": 7903,
+          "sha512": "5a629428264d7656999c92785fea501a2f928fc37e91391c64f033e0356c226fa679ced2559e92d04199a985aa07b01e85a491695a4c5a5bc09664ca6245b1b1",
+          "sha256": "2dccce6ecc122dea668203b89f46ddcff8a6fcb453ce57a7c0736e6bd1d3bc1b",
+          "sha1": "02ab3807ab105a7b653e52fac6c73e52a68c0ed2",
+          "md5": "51a9f692aef886dd66d0641726b8417f"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.11.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mutations-definitions-jvm-0.3.2.jar",
+          "url": "mutations-definitions-jvm-0.3.2.jar",
+          "size": 7903,
+          "sha512": "5a629428264d7656999c92785fea501a2f928fc37e91391c64f033e0356c226fa679ced2559e92d04199a985aa07b01e85a491695a4c5a5bc09664ca6245b1b1",
+          "sha256": "2dccce6ecc122dea668203b89f46ddcff8a6fcb453ce57a7c0736e6bd1d3bc1b",
+          "sha1": "02ab3807ab105a7b653e52fac6c73e52a68c0ed2",
+          "md5": "51a9f692aef886dd66d0641726b8417f"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "mutations-definitions-jvm-0.3.2-sources.jar",
+          "url": "mutations-definitions-jvm-0.3.2-sources.jar",
+          "size": 3642,
+          "sha512": "1123d41436ae1726a3d1550d134058de78e62c8a836f7bd6e0f245a0e5399f4f11c548efbdfa92963fe9b27a0a73db0ada20fbdbe0451ff4a115aa5f9e0e68a7",
+          "sha256": "fbc7b2cb7d7a3dc1814d5fa0138f70e4d52fa93ccdd173a8e5f4026b8cff5a30",
+          "sha1": "5fa4a034b070fa576732e7afbde31759ea37f397",
+          "md5": "63400e370f9b37fc7e60fee832159983"
+        }
+      ]
+    }
+  ]
+}

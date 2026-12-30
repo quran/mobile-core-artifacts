@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../mushaf/0.3.2/mushaf-0.3.2.module",
+    "group": "com.quran",
+    "module": "mushaf",
+    "version": "0.3.2",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "androidApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mushaf.aar",
+          "url": "mushaf-android-0.3.2.aar",
+          "size": 85085,
+          "sha512": "2584dfeee4da2a22d024a6cc11578fb60a1c620adc7a57169e6bc70b860858ee9f93b6a613f47bb2a41144622fd8a40a6d3c93c3d475db72f331710801dc8974",
+          "sha256": "961fc1b7debd91eeb2da7e6b974dd400a0b56bd71e1f642b6da5d99936941add",
+          "sha1": "8de6cbd9bbd2f405de4707cb4f25573e81554062",
+          "md5": "418c5bbe523597d1883a2e92a408cb5a"
+        }
+      ]
+    },
+    {
+      "name": "androidRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "aar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mushaf.aar",
+          "url": "mushaf-android-0.3.2.aar",
+          "size": 85085,
+          "sha512": "2584dfeee4da2a22d024a6cc11578fb60a1c620adc7a57169e6bc70b860858ee9f93b6a613f47bb2a41144622fd8a40a6d3c93c3d475db72f331710801dc8974",
+          "sha256": "961fc1b7debd91eeb2da7e6b974dd400a0b56bd71e1f642b6da5d99936941add",
+          "sha1": "8de6cbd9bbd2f405de4707cb4f25573e81554062",
+          "md5": "418c5bbe523597d1883a2e92a408cb5a"
+        }
+      ]
+    },
+    {
+      "name": "androidSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "android",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "androidJvm"
+      },
+      "files": [
+        {
+          "name": "mushaf-android-0.3.2-sources.jar",
+          "url": "mushaf-android-0.3.2-sources.jar",
+          "size": 16718,
+          "sha512": "491dfc0481a68d23d4bfb9c38a0b0fda0ae5b344ffbd07a53e421e45ced4b26fd183912bca273d76325785c94604565ed7bcd64b9db73627836385ec5ef9db44",
+          "sha256": "6f9ebdd636435e5aa277867c6d744b46eaeae22099e95976546a4ff301a62412",
+          "sha1": "bd2de07dc50323acb1ee9a694584b02db2bd1dfb",
+          "md5": "31088a504bfd8440395f3fc739c4b935"
+        }
+      ]
+    }
+  ]
+}

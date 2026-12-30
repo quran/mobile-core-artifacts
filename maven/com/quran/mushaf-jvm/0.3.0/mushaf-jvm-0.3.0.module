@@ -1,0 +1,102 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "url": "../../mushaf/0.3.0/mushaf-0.3.0.module",
+    "group": "com.quran",
+    "module": "mushaf",
+    "version": "0.3.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.9.4"
+    }
+  },
+  "variants": [
+    {
+      "name": "jvmApiElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mushaf-jvm-0.3.0.jar",
+          "url": "mushaf-jvm-0.3.0.jar",
+          "size": 90036,
+          "sha512": "7ed35c28f0046ddcec73b8ccb02b2a11ebf250e87cf85148bf5669b696f57573b6934516caecf20db6685001ce7278d081de023819c90950b8d65fb1cb564166",
+          "sha256": "0af9a452a73636b7010d532f4a14505624c938192a89be618339c04e0bfc32d2",
+          "sha1": "45e1ad67f47b2abf8b58f1af90e4a71d7279f151",
+          "md5": "392c5ea6f0ebbbb7b1d4257e9f3a648a"
+        }
+      ]
+    },
+    {
+      "name": "jvmRuntimeElements-published",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.5.0"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "mushaf-jvm-0.3.0.jar",
+          "url": "mushaf-jvm-0.3.0.jar",
+          "size": 90036,
+          "sha512": "7ed35c28f0046ddcec73b8ccb02b2a11ebf250e87cf85148bf5669b696f57573b6934516caecf20db6685001ce7278d081de023819c90950b8d65fb1cb564166",
+          "sha256": "0af9a452a73636b7010d532f4a14505624c938192a89be618339c04e0bfc32d2",
+          "sha1": "45e1ad67f47b2abf8b58f1af90e4a71d7279f151",
+          "md5": "392c5ea6f0ebbbb7b1d4257e9f3a648a"
+        }
+      ]
+    },
+    {
+      "name": "jvmSourcesElements-published",
+      "attributes": {
+        "org.gradle.category": "documentation",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.docstype": "sources",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "files": [
+        {
+          "name": "mushaf-jvm-0.3.0-sources.jar",
+          "url": "mushaf-jvm-0.3.0-sources.jar",
+          "size": 16718,
+          "sha512": "491dfc0481a68d23d4bfb9c38a0b0fda0ae5b344ffbd07a53e421e45ced4b26fd183912bca273d76325785c94604565ed7bcd64b9db73627836385ec5ef9db44",
+          "sha256": "6f9ebdd636435e5aa277867c6d744b46eaeae22099e95976546a4ff301a62412",
+          "sha1": "bd2de07dc50323acb1ee9a694584b02db2bd1dfb",
+          "md5": "31088a504bfd8440395f3fc739c4b935"
+        }
+      ]
+    }
+  ]
+}
